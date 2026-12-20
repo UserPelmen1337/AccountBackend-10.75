@@ -1,0 +1,75 @@
+Unofficial private test server for MadOut2 (BigCityLegacy) client 10.75
+Terms of use and disclaimer / Условия использования и отказ от ответственности
+
+(Draft. English text is the governing version; a Russian summary follows.)
+
+1. SCOPE
+These terms apply only to the original work of the author of this repository
+(the "Project Code"). They do NOT apply to:
+  - code and ideas taken from AccountBackend1018 and APKPatcher1018 by zzest-dev,
+    which remain subject to their author's rights and any permission he grants;
+  - third-party components in this repository (for example Dobby in vendor/,
+    Newtonsoft.Json, SQLite), which keep their own licenses;
+  - the game itself (MadOut2 / BigCityLegacy, package com.MadOut.BIG), its APK,
+    OBB and assets. These are not part of this repository and are not licensed
+    to you by the author. All rights to the game belong to its rights holders.
+
+2. PERMISSION
+Subject to section 1 and the restrictions below, you may use, read, copy and
+modify the Project Code for personal, non-commercial purposes, including running
+a private test server for yourself and people you know.
+
+3. RESTRICTIONS
+You may NOT:
+  a) use this project to interfere with, attack, overload or imitate the official
+     game servers, or to access accounts or data of other people without permission;
+  b) distribute the game's APK, OBB or other game files, or APK files patched with
+     this project's patcher, together with this project;
+  c) use this project for commercial purposes, including selling access to a server
+     or selling modified game copies;
+  d) run a public server that collects real personal data, payments or credentials
+     from other people;
+  e) remove the attribution to the original authors, or present this project as an
+     official product of the game's developers or publishers.
+
+4. NO AFFILIATION
+This project is unofficial. It is not affiliated with, endorsed by or sponsored
+by the developers or publishers of the game. Names and trademarks belong to their
+respective owners.
+
+5. NO WARRANTY
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IT IS NOT
+GUARANTEED TO WORK WITH ANY GAME VERSION OTHER THAN 10.75.
+
+6. LIMITATION OF LIABILITY
+THE AUTHOR IS NOT RESPONSIBLE FOR HOW OTHER PEOPLE USE THIS PROJECT, AND IS NOT
+LIABLE FOR ANY CLAIM, DAMAGE, LOSS OF DATA, ACCOUNT BAN OR OTHER CONSEQUENCES
+ARISING FROM THE USE OF THE PROJECT. YOU USE IT AT YOUR OWN RISK AND ARE
+RESPONSIBLE FOR COMPLYING WITH THE LAW AND WITH THE GAME'S TERMS OF SERVICE.
+
+7. TERMINATION
+If you break these terms, your permission under section 2 ends automatically.
+
+------------------------------------------------------------------------------
+КРАТКО ПО-РУССКИ (при расхождении главным считается английский текст)
+
+1. Условия относятся только к коду автора этого репозитория. Они не относятся к
+   коду и идеям zzest-dev (AccountBackend1018, APKPatcher1018), к чужим
+   библиотекам (Dobby, Newtonsoft.Json, SQLite) и к самой игре.
+2. Можно использовать, изучать, копировать и изменять код для личных,
+   некоммерческих целей, в том числе запускать приватный тестовый сервер для
+   себя и знакомых.
+3. Нельзя: вмешиваться в работу официальных серверов и получать доступ к чужим
+   аккаунтам; распространять APK, OBB и файлы игры или пропатченные APK; извлекать
+   коммерческую выгоду; запускать публичный сервер, собирающий личные данные или
+   платежи; удалять указание авторов или выдавать проект за официальный.
+4. Проект неофициальный и не связан с разработчиками игры.
+5. Проект предоставляется «как есть», без гарантий.
+6. Автор не отвечает за то, как другие люди используют проект, и за любые
+   последствия (потеря данных, блокировка аккаунта и т.п.). Ты используешь его
+   на свой риск и сам отвечаешь за соблюдение закона и правил игры.
+7. При нарушении условий разрешение прекращается.
+
+Author / Автор: UserPelmen1337
+Based on / На основе: github.com/zzest-dev/AccountBackend1018 and github.com/zzest-dev/APKPatcher1018

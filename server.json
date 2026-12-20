@@ -1,0 +1,17 @@
+{
+  "listen_host": "127.0.0.1",
+  "listen_port": 10118,
+  "database": "data/accounts.sqlite3",
+  "catalog_directory": "data",
+  "new_account": {
+    "coins": 50000,
+    "diamonds": 30
+  },
+  "missions": {
+    "accept_unknown_missions": true,
+    "enforce_mission_order": false,
+    "trust_client": true,
+    "default_car_price": 100000,
+    "grant_all_cars": false
+  }
+}

@@ -1,0 +1,167 @@
+﻿{
+  "v": 2,
+  "carName": "CarU_06",
+  "engine": "Engine_500",
+  "items": [],
+  "wheels": [
+    {
+      "model": "Wheel_38",
+      "idx": 0,
+      "colors": [
+        {
+          "name": "disc",
+          "color": "#FFC200FF",
+          "metallic": 0.88,
+          "gloss": 0.69
+        },
+        {
+          "name": "support",
+          "color": "#FF0000FF",
+          "metallic": 0.53,
+          "gloss": 0.77
+        },
+        {
+          "name": "ray",
+          "color": "#FFC200FF",
+          "metallic": 0.88,
+          "gloss": 0.69
+        }
+      ],
+      "rad": 40.0,
+      "width": 38.0,
+      "tire": "Tire_20",
+      "tireSize": 6.6,
+      "susp_height": 10.0,
+      "susp_stiff": 0.12,
+      "susp_z_ange": 0.0,
+      "susp_x_offset": 0.0,
+      "susp_y_offset": 0.0
+    },
+    {
+      "model": "Wheel_38",
+      "idx": 1,
+      "colors": [
+        {
+          "name": "disc",
+          "color": "#FFC200FF",
+          "metallic": 0.88,
+          "gloss": 0.69
+        },
+        {
+          "name": "support",
+          "color": "#FF0000FF",
+          "metallic": 0.53,
+          "gloss": 0.77
+        },
+        {
+          "name": "ray",
+          "color": "#FFC200FF",
+          "metallic": 0.88,
+          "gloss": 0.69
+        }
+      ],
+      "rad": 40.0,
+      "width": 38.0,
+      "tire": "Tire_20",
+      "tireSize": 6.6,
+      "susp_height": 10.0,
+      "susp_stiff": 0.12,
+      "susp_z_ange": 0.0,
+      "susp_x_offset": 0.0,
+      "susp_y_offset": 0.0
+    }
+  ],
+  "colors": [
+    {
+      "name": "body",
+      "color": "#FFFFFFFF",
+      "metallic": 0.77,
+      "gloss": 0.74
+    },
+    {
+      "name": "hood",
+      "color": "#FFFFFFFF",
+      "metallic": 0.77,
+      "gloss": 0.74
+    },
+    {
+      "name": "front#b",
+      "color": "#FFFFFFFF",
+      "metallic": 0.77,
+      "gloss": 0.74
+    },
+    {
+      "name": "trunk",
+      "color": "#FFFFFFFF",
+      "metallic": 0.77,
+      "gloss": 0.74
+    },
+    {
+      "name": "back#b",
+      "color": "#FFFFFFFF",
+      "metallic": 0.77,
+      "gloss": 0.74
+    },
+    {
+      "name": "doors",
+      "color": "#FFFFFFFF",
+      "metallic": 0.77,
+      "gloss": 0.74
+    },
+    {
+      "name": "front",
+      "color": "#00000024",
+      "metallic": 0.72,
+      "gloss": 0.61
+    },
+    {
+      "name": "front up",
+      "color": "#000000EB",
+      "metallic": 0.72,
+      "gloss": 0.61
+    },
+    {
+      "name": "mid",
+      "color": "#0000004F",
+      "metallic": 0.72,
+      "gloss": 0.61
+    },
+    {
+      "name": "back",
+      "color": "#000000EB",
+      "metallic": 0.72,
+      "gloss": 0.61
+    },
+    {
+      "name": "back#l",
+      "color": "#B802021A",
+      "metallic": 0.82,
+      "gloss": 0.76
+    },
+    {
+      "name": "front#l",
+      "color": "#FFFFFF05",
+      "metallic": 1.0,
+      "gloss": 0.82
+    },
+    {
+      "name": "back#n",
+      "color": "#FFFFFFFF",
+      "metallic": 0.0,
+      "gloss": 0.0
+    },
+    {
+      "name": "salon",
+      "color": "#787878FF",
+      "metallic": 0.0,
+      "gloss": 0.51
+    }
+  ],
+  "number": {
+    "number": "",
+    "country": "",
+    "flag": null
+  },
+  "WD": "AWD",
+  "upgrades": []
+}

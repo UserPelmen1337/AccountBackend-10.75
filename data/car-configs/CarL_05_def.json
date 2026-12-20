@@ -1,0 +1,168 @@
+﻿{
+  "v": 2,
+  "carName": "CarL_05",
+  "engine": "Engine_80_Tractor",
+  "items": [],
+  "wheels": [
+    {
+      "model": "Wheel_25",
+      "idx": 0,
+      "colors": [
+        {
+          "name": "disc",
+          "color": "#E3E3E3FF",
+          "metallic": 0.67,
+          "gloss": 0.68
+        },
+        {
+          "name": "support",
+          "color": "#FF0000FF",
+          "metallic": 0.67,
+          "gloss": 0.68
+        },
+        {
+          "name": "ray",
+          "color": "#E3E3E3FF",
+          "metallic": 0.67,
+          "gloss": 0.68
+        },
+        {
+          "name": "ray 2",
+          "color": "#E3E3E3FF",
+          "metallic": 0.67,
+          "gloss": 0.68
+        }
+      ],
+      "rad": 27.0,
+      "width": 24.0,
+      "tire": "Tire_7",
+      "tireSize": 12.0,
+      "susp_height": 6.0,
+      "susp_stiff": 0.3,
+      "susp_z_ange": 0.0,
+      "susp_x_offset": 2.0,
+      "susp_y_offset": -7.0
+    },
+    {
+      "model": "Wheel_25",
+      "idx": 1,
+      "colors": [
+        {
+          "name": "disc",
+          "color": "#E3E3E3FF",
+          "metallic": 0.67,
+          "gloss": 0.68
+        },
+        {
+          "name": "support",
+          "color": "#FF0000FF",
+          "metallic": 0.67,
+          "gloss": 0.68
+        },
+        {
+          "name": "ray",
+          "color": "#E3E3E3FF",
+          "metallic": 0.67,
+          "gloss": 0.68
+        },
+        {
+          "name": "ray 2",
+          "color": "#E3E3E3FF",
+          "metallic": 0.67,
+          "gloss": 0.68
+        }
+      ],
+      "rad": 27.0,
+      "width": 24.0,
+      "tire": "Tire_7",
+      "tireSize": 12.0,
+      "susp_height": 6.0,
+      "susp_stiff": 0.3,
+      "susp_z_ange": 0.0,
+      "susp_x_offset": 2.0,
+      "susp_y_offset": -7.0
+    }
+  ],
+  "colors": [
+    {
+      "name": "back#l",
+      "color": "#84848408",
+      "metallic": 0.78,
+      "gloss": 0.78
+    },
+    {
+      "name": "body",
+      "color": "#7F1139FF",
+      "metallic": 0.86,
+      "gloss": 0.69
+    },
+    {
+      "name": "hood",
+      "color": "#7F1139FF",
+      "metallic": 0.86,
+      "gloss": 0.69
+    },
+    {
+      "name": "trunk",
+      "color": "#7F1139FF",
+      "metallic": 0.86,
+      "gloss": 0.69
+    },
+    {
+      "name": "doors",
+      "color": "#7F1139FF",
+      "metallic": 0.86,
+      "gloss": 0.69
+    },
+    {
+      "name": "front#l",
+      "color": "#8A8A8A08",
+      "metallic": 0.7,
+      "gloss": 0.74
+    },
+    {
+      "name": "front",
+      "color": "#0000001C",
+      "metallic": 0.41,
+      "gloss": 0.73
+    },
+    {
+      "name": "front up",
+      "color": "#0000001C",
+      "metallic": 0.41,
+      "gloss": 0.73
+    },
+    {
+      "name": "mid",
+      "color": "#0000001C",
+      "metallic": 0.41,
+      "gloss": 0.73
+    },
+    {
+      "name": "back",
+      "color": "#0000001C",
+      "metallic": 0.41,
+      "gloss": 0.73
+    },
+    {
+      "name": "back#n",
+      "color": "#C5C5C5FF",
+      "metallic": 0.0,
+      "gloss": 0.0
+    },
+    {
+      "name": "around#n",
+      "color": "#1F1F1FFF",
+      "metallic": 0.0,
+      "gloss": 0.0
+    }
+  ],
+  "number": {
+    "number": "",
+    "country": "",
+    "flag": null
+  },
+  "WD": "FWD",
+  "upgrades": [],
+  "horn": "Horn_2"
+}

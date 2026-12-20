@@ -1,0 +1,180 @@
+﻿{
+  "v": 2,
+  "carName": "CarS_03",
+  "engine": "Engine_500",
+  "items": [],
+  "wheels": [
+    {
+      "model": "Wheel_3",
+      "idx": 0,
+      "colors": [
+        {
+          "name": "disc",
+          "color": "#DCDCDCFF",
+          "metallic": 1.0,
+          "gloss": 0.73
+        },
+        {
+          "name": "support",
+          "color": "#BA3D0BFF",
+          "metallic": 0.0,
+          "gloss": 0.67
+        },
+        {
+          "name": "ray",
+          "color": "#DCDCDCFF",
+          "metallic": 0.95,
+          "gloss": 1.0
+        }
+      ],
+      "rad": 37.0,
+      "width": 37.0,
+      "tire": "Tire_0",
+      "tireSize": 7.24028254,
+      "susp_height": 12.0,
+      "susp_stiff": 0.15,
+      "susp_z_ange": 0.0,
+      "susp_x_offset": 1.0,
+      "susp_y_offset": -5.0
+    },
+    {
+      "model": "Wheel_3",
+      "idx": 1,
+      "colors": [
+        {
+          "name": "disc",
+          "color": "#DCDCDCFF",
+          "metallic": 1.0,
+          "gloss": 0.73
+        },
+        {
+          "name": "support",
+          "color": "#BA3D0BFF",
+          "metallic": 0.0,
+          "gloss": 0.67
+        },
+        {
+          "name": "ray",
+          "color": "#DCDCDCFF",
+          "metallic": 0.95,
+          "gloss": 1.0
+        }
+      ],
+      "rad": 37.0,
+      "width": 37.0,
+      "tire": "Tire_0",
+      "tireSize": 7.24028254,
+      "susp_height": 12.0,
+      "susp_stiff": 0.15,
+      "susp_z_ange": 0.0,
+      "susp_x_offset": 1.0,
+      "susp_y_offset": -5.0
+    }
+  ],
+  "colors": [
+    {
+      "name": "body",
+      "color": "#E75419FF",
+      "metallic": 0.66,
+      "gloss": 0.96
+    },
+    {
+      "name": "hood",
+      "color": "#E75419FF",
+      "metallic": 0.66,
+      "gloss": 0.96
+    },
+    {
+      "name": "front#b",
+      "color": "#E75419FF",
+      "metallic": 0.66,
+      "gloss": 0.96
+    },
+    {
+      "name": "trunk",
+      "color": "#E75419FF",
+      "metallic": 0.66,
+      "gloss": 0.96
+    },
+    {
+      "name": "back#b",
+      "color": "#E75419FF",
+      "metallic": 0.66,
+      "gloss": 0.96
+    },
+    {
+      "name": "doors",
+      "color": "#E75419FF",
+      "metallic": 0.66,
+      "gloss": 0.96
+    },
+    {
+      "name": "front",
+      "color": "#4646464F",
+      "metallic": 1.0,
+      "gloss": 1.0
+    },
+    {
+      "name": "front up",
+      "color": "#1D1D1D87",
+      "metallic": 1.0,
+      "gloss": 1.0
+    },
+    {
+      "name": "mid",
+      "color": "#4646464F",
+      "metallic": 1.0,
+      "gloss": 1.0
+    },
+    {
+      "name": "back",
+      "color": "#4646464F",
+      "metallic": 1.0,
+      "gloss": 1.0
+    },
+    {
+      "name": "back#l",
+      "color": "#6B5D5D0A",
+      "metallic": 0.97,
+      "gloss": 0.96
+    },
+    {
+      "name": "front#l",
+      "color": "#98A7AB0D",
+      "metallic": 0.98,
+      "gloss": 0.98
+    },
+    {
+      "name": "around#n",
+      "color": "#1B1B1BFF",
+      "metallic": 0.0,
+      "gloss": 0.0
+    },
+    {
+      "name": "back#n",
+      "color": "#191919FF",
+      "metallic": 0.0,
+      "gloss": 0.0
+    },
+    {
+      "name": "text#n",
+      "color": "#FFFFFFFF",
+      "metallic": 0.0,
+      "gloss": 0.0
+    },
+    {
+      "name": "salon",
+      "color": "#080301FF",
+      "metallic": 0.0,
+      "gloss": 0.25
+    }
+  ],
+  "number": {
+    "number": "",
+    "country": "",
+    "flag": ""
+  },
+  "WD": "AWD",
+  "upgrades": [],
+  "horn": "Horn_4"
+}
